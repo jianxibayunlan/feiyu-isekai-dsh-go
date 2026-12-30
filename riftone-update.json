@@ -1,0 +1,10 @@
+{
+  "versionName": "0.9.90",
+  "versionCode": 114,
+  "apkSeq": 113,
+  "apkUrl": "",
+  "notes": "局域网联动与MCP共用端口状态拆分：关联动立即显示已关并销毁访问码/会话，MCP只保留/mcp。发新版时填 apkUrl 直链。",
+  "sizeBytes": 1093258,
+  "sha256": "d721056ede819045e82fef8205b78c72e492ce506e2612ed5703df904f6d9cd3",
+  "pageUrl": "https://github.com/jianxibayunlan/feiyu-isekai-dsh-go/releases"
+}
